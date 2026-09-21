@@ -1,0 +1,6 @@
+* 🏠 [Inici](Inici)
+* 📄 [RA1 - Documents](RA1-Documents)
+  * 🐧 [Instal·lació Linux](Instal-lacio-Linux)
+  * 🪟 [Instal·lació Windows](Instal-lacio-Windows)
+* 📄 [RA2 - Documents](RA2-Documents)
+* [Insígnies](Insignies)
