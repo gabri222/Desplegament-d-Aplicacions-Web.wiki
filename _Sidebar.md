@@ -4,3 +4,5 @@
 * 🐧 [RA3 - Documents](RA3-Documents)
 * 🐧 [RA4 - Documents](RA4-Documents)
 * 🐧 [RA5 - Documents](RA5-Documents)
+* 🐧 [RA6 - Documents](RA6-Documents)
+  * ♦️ [Editor de GIT](Editor de GIT)
