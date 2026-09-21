@@ -1,1 +1,2 @@
-Falta por reñenar
+PROXIMANETNE... 
+<img width="100" height="100" alt="d1686a1ad54967230688d891337e607c" src="https://github.com/user-attachments/assets/b13819f8-9e0f-4367-942f-801ef4a6a108" />
