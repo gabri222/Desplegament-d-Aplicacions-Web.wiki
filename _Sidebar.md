@@ -5,4 +5,4 @@
 * 🐧 [RA4 - Documents](RA4-Documents)
 * 🐧 [RA5 - Documents](RA5-Documents)
 * 🐧 [RA6 - Documents](RA6-Documents)
-  * ♦️ [Editor_de_github](Editor_de_github)
+  * <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/3091ab89-4f2c-46af-a7a3-c81d06546d9e" /> [Editor_de_github](Editor_de_github)
