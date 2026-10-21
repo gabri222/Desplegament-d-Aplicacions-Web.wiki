@@ -2,19 +2,19 @@
 
 ### 1. Generar el directori de treball
 Primer de tot, crearem la ruta on s'emmagatzemaran els arxius de configuració del servei:
-```bash
+```
 sudo mkdir -p /opt/portainer
 ```
 
 ### 2. Navegar a l'interior de la carpeta
 Accedeix al directori creat recentment:
-```bash
+```
 cd /opt/portainer
 ```
 
 ### 3. Crear i configurar el document de definició
 Obre l'editor de text per crear l'arxiu de configuració de Docker Compose:
-```bash
+```
 sudo nano docker-compose.yml
 ```
 
@@ -42,13 +42,13 @@ volumes:
 
 ### 4. Engegar el contenidor
 Executa el següent comandament per aixecar el servei en segon pla:
-```bash
+```
 sudo docker compose up -d
 ```
 
 ### 5. Comprovar l'estat d'execució
 Verifica que el contenidor s'està executant correctament:
-```bash
+```
 sudo docker ps
 ```
 
