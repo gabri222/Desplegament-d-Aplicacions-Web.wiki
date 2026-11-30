@@ -140,15 +140,3 @@ sudo docker network inspect mi_red
 3. Si accedes al panel principal y ves la base de datos **`my_database`** en el menú lateral izquierdo, la instalación se ha completado con éxito.
 
 ---
-
-##  6. Errores comunes y cómo solucionarlos
-
-| Error / Problema | Causa | Solución |
-| :--- | :--- | :--- |
-| **`Your Portainer instance timed out for security purposes`** | Portainer se bloquea por seguridad si pasan unos minutos desde su instalación sin crear el usuario administrador. | Reinicia el contenedor con `sudo docker restart portainer` y recarga la página en el navegador (`F5`). |
-| **Solicita un `Setup token` al crear el usuario en Portainer** | Medida de seguridad de Portainer para verificar acceso al servidor. | Ejecuta `sudo docker logs portainer`, busca la línea `Setup token:`, copia el código y pégalo en el navegador. |
-| **No aparece `Networks` en el menú lateral de Portainer** | Estás en la vista general (como *GitOps Workflows*) en lugar de dentro del entorno Docker. | Haz clic en el icono de la casa (**Home**) arriba y entra en **`local`**. |
-| **`Access denied for user 'root'@'172.21.0.4'`** | Contraseña incorrecta, o bien se modificó `MYSQL_ROOT_PASSWORD` tras el primer arranque (el volumen persistente conserva la contraseña inicial). | Revisa la contraseña con `sudo docker inspect mysql-container \| grep MYSQL_ROOT_PASSWORD`. Si sigue fallando, borra el contenedor y el volumen desde `/opt/mysql` con `sudo docker compose down -v`, vuelve a arrancarlo con `sudo docker compose up -d` y reconéctalo a `mi_red`. |
-| **`Access denied for user 'Root'@'172.21.0.4'`** | MySQL distingue entre mayúsculas y minúsculas; el usuario `Root` no existe. *(La IP `172.21.x.x` es normal, corresponde a la IP interna de phpMyAdmin).* | Escribe el usuario **`root`** completamente en minúsculas. |
-| **`network 192.168.248.129 not found`** | Se introdujo la IP del servidor en lugar del nombre de la red de Docker. | Usa el nombre de la red (`mi_red`). Puedes listar tus redes con `sudo docker network ls`. |
-| **`endpoint with name ... already exists in network mi_red`** | No es un error crítico: indica que el contenedor ya estaba conectado a esa red previamente. | No requiere ninguna acción adicional. |
