@@ -54,5 +54,5 @@ sudo docker ps
 
 ### 6. Accés a la interfície web
 Un cop iniciat, pots accedir a Portainer a través dels següents protocols:
-* **HTTPS:** `https://localhost:9443`
-* **HTTP:** `http://localhost:9000`
+* **HTTPS:** `https://ipdelservidor:9443`
+* **HTTP:** `http://ipdelservidor:9000`
