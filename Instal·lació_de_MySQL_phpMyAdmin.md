@@ -1,10 +1,10 @@
-# 🐳 Instalación y configuración de MySQL + phpMyAdmin en Docker
+#  Instalación y configuración de MySQL + phpMyAdmin en Docker
 
 Guía paso a paso para desplegar **MySQL** y **phpMyAdmin** usando **Docker Compose**, conectarlos junto a **NGINX** mediante una red virtual creada en **Portainer**, y resolver los errores más comunes durante el proceso.
 
 ---
 
-## 🚀 1. Instalar y arrancar MySQL
+##  1. Instalar y arrancar MySQL
 
 1. Crea una carpeta para el servicio de MySQL dentro de `/opt` y accede a ella:
    ```bash
@@ -46,7 +46,7 @@ Guía paso a paso para desplegar **MySQL** y **phpMyAdmin** usando **Docker Comp
 
 ---
 
-## 🌐 2. Crear la red virtual desde Portainer
+##  2. Crear la red virtual desde Portainer
 
 Una red virtual (*bridge*) permite que los contenedores se comuniquen entre sí de forma interna usando sus nombres o alias.
 
@@ -67,7 +67,7 @@ Una red virtual (*bridge*) permite que los contenedores se comuniquen entre sí 
    ```
 ---
 
-## 🛠️ 3. Instalar y arrancar phpMyAdmin
+##  3. Instalar y arrancar phpMyAdmin
 
 1. Crea una carpeta independiente para phpMyAdmin y entra en ella:
    ```bash
@@ -101,7 +101,7 @@ Una red virtual (*bridge*) permite que los contenedores se comuniquen entre sí 
 
 ---
 
-## 🔗 4. Conectar los contenedores a la red
+##  4. Conectar los contenedores a la red
 
 Para que MySQL, NGINX y phpMyAdmin puedan comunicarse entre sí, conéctalos a `mi_red` desde la terminal:
 
@@ -122,7 +122,7 @@ Para que MySQL, NGINX y phpMyAdmin puedan comunicarse entre sí, conéctalos a `
 
 ---
 
-## ✅ 5. Comprobar que todo funciona
+##  5. Comprobar que todo funciona
 
 ### Desde Portainer
 Ve a **Networks > `mi_red`** y baja hasta la sección **Containers in network**. Deberían aparecer listados los tres contenedores (`mysql-container`, `nginx-web` y `phpmyadmin`) con sus respectivas direcciones IP internas.
@@ -141,7 +141,7 @@ sudo docker network inspect mi_red
 
 ---
 
-## ⚠️ 6. Errores comunes y cómo solucionarlos
+##  6. Errores comunes y cómo solucionarlos
 
 | Error / Problema | Causa | Solución |
 | :--- | :--- | :--- |
