@@ -64,14 +64,15 @@ Una red virtual (*bridge*) permite que los contenedores se comuniquen entre sí 
 4. En el campo **Name**, escribe `mi_red`.
 5. Deja el **Driver** en `bridge` y el resto de campos con sus valores por defecto.
 6. Baja hasta el final y haz clic en **Create the network**.
-
-
+   ```bash
+   sudo docker logs portainer
+   ```
 ###si no te deja entras usa 
    ```bash
    cd /opt/portainer   
    sudo docker compose down -v
    sudo docker compose up -d
-```
+   ```
 ---
 
 ## 🛠️ 3. Instalar y arrancar phpMyAdmin
