@@ -4,14 +4,6 @@ Guía paso a paso para desplegar **MySQL** y **phpMyAdmin** usando **Docker Comp
 
 ---
 
-## 📋 Requisitos previos
-
-- Tener instalado **Docker** y **Docker Compose**.
-- Tener **Portainer** y un contenedor de **NGINX** (`nginx-web`) ya desplegados.
-- Acceso a la terminal del servidor con permisos de administrador (`sudo`).
-
----
-
 ## 🚀 1. Instalar y arrancar MySQL
 
 1. Crea una carpeta para el servicio de MySQL dentro de `/opt` y accede a ella:
